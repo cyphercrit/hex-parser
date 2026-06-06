@@ -13,8 +13,13 @@ namespace hexParser {
         std::string error;
     };
 
+    // Returns a normalized version of the input string suitable for parsing.
     std::string normalizeInput(std::string_view input);
+
+    // Parses a hexadecimal string into bytes and reports success or failure.
     ParseResult parseHexString(std::string_view input);
+
+    // Converts a byte buffer into a hexadecimal string representation.
     std::string bytesToHex(const std::vector<std::uint8_t>& bytes);
 
 }
